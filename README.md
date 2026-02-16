@@ -1,0 +1,2 @@
+# ajcrafttech
+Mening birinchi saytim
